@@ -59,3 +59,33 @@ Replace the example backend values with your own credentials. Never upload `.env
 
 ## Project Status
 Core authentication and job application management features are implemented and tested.s
+
+
+## Application Architecture
+
+JobTrack follows a MERN stack architecture:
+
+- **Frontend:** React handles the login, registration, dashboard, and job application interface.
+- **Backend:** Node.js and Express provide REST APIs.
+- **Database:** MongoDB stores user and job application details.
+- **Authentication:** JWT protects job application routes.
+
+### Application Flow
+
+React Frontend → Axios API Requests → Express Backend → MongoDB Database
+
+## AI Development Experience – Code0
+
+I used the Code0 VS Code extension during development to review and understand my application.
+
+### Tasks performed
+
+1. **Project Structure Review:** Reviewed frontend, backend, and database communication.
+2. **Authentication Review:** Reviewed registration, login, password hashing, and JWT verification.
+3. **API Review:** Reviewed job application CRUD operations and authorization.
+4. **Frontend Review:** Reviewed dashboard layout, search, filters, and usability.
+5. **Documentation Review:** Reviewed README content and setup instructions.
+
+### Outcome
+
+Code0 helped identify possible improvements and understand the application structure. I reviewed its suggestions against my existing implementation.
